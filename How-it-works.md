@@ -1,10 +1,4 @@
-A rewrite of the [HitProxy](https://github.com/hultqvist/hitproxy/) HTTP proxy inspired by the Firefox addons
-[RequestPolicy](https://www.requestpolicy.com/) and
-[RefControl](http://www.stardrifter.org/refcontrol/).
-
-Compared to HitProxy this one will work with SSL encrypted requests and has a better user interface in the browser.
-
-## How it works
+# How it works
 
 With every website and image the browser sends a request.
 This extension looks at every request, where it comes from(Referer header) and where it is going(URL). It only looks at the domain-name part(example.com), not the path(example.com<del>/path/inside/website.html</del>)
