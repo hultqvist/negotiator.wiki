@@ -1,4 +1,4 @@
-A rewrite of the [HitProxy](/hitproxy/) HTTP proxy inspired by the Firefox addons
+A rewrite of the [HitProxy](https://github.com/hultqvist/hitproxy/) HTTP proxy inspired by the Firefox addons
 [RequestPolicy](https://www.requestpolicy.com/) and
 [RefControl](http://www.stardrifter.org/refcontrol/).
 
