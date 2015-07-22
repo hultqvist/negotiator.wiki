@@ -23,7 +23,7 @@ Using the menu: Preferences -> Tools -> Extensions
 or
 
 Type this into the address field:
-<code>chrome://chrome/extensions/</code>
+<code>chrome://extensions/</code>
 
 ## 3. Drag the downloaded file into the extension page
 
