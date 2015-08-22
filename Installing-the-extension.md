@@ -4,7 +4,7 @@
 Google has changed their Windows version of Chrome to only allow extensions from their store.
 
 If you're running windows you must therefore 
-[install KISS Privacy from chrome web store](https://chrome.google.com/webstore/detail/kiss-privacy/lfopjlendebbnfddpgpoaahmpbgmffii)
+[install Negotiator from chrome web store](https://chrome.google.com/webstore/detail/negotiator/lfopjlendebbnfddpgpoaahmpbgmffii)
 
 # Installing the extension
 
@@ -14,7 +14,7 @@ This is how to install the extension into your Google-Chrome or Chromium browser
 
 ## 1. Download the extension file
 
-[Click here](https://silentorbit.com/extensions/Kiss.crx)
+[Click here](https://silentorbit.com/extensions/Negotiator.crx)
 
 ## 2. Open the extension page
 
